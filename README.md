@@ -12,7 +12,7 @@ Started as a script to automate my Kyara.games account and turned into a desktop
 **[website](https://github.com/vukkywuk/website)**
 The code behind vukh.net. It runs in Docker on my own VPS and redeploys whenever I push to main. Blog posts are stored in Postgres, and I write them in a small editor I built into the site. It keeps every published version and won't publish a post that's broken.
 
-**ImperiumOS** *(private)*
+**CyberLeague** *(private)*
 A Roblox clan combat game I'm working on. The interesting part is the gun system. The server decides everything that matters, like damage, fire rate and where a shot can come from, so exploiters can't just tell it they hit someone. It also has a deploy script that pushes one build to every map at once, and a small API and Discord bot for moderation.
 
 #### What I use
